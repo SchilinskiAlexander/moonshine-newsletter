@@ -6,6 +6,10 @@ Newsletter für [MoonShine](https://getmoonshine.app) v5 (Laravel 13): Anmeldung
 
 Mit `schilinskialexander/moonshine-shop` gibt es zusätzlich das Häkchen in der Kasse.
 
+![moonshine-newsletter: Bildschirmfoto 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-newsletter/main/docs/images/newsletter.png)
+
+![moonshine-newsletter: Bildschirmfoto 2](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-newsletter/main/docs/images/newsletter-campaign.png)
+
 ## Funktionen
 
 - **Anmeldung** unter `/newsletter` (oder `@include('moonshine-newsletter::form')`), mit freiwilligem Vornamen (oben) und Einwilligungstext.

@@ -6,6 +6,10 @@ Newsletter for [MoonShine](https://getmoonshine.app) v5 (Laravel 13): sign-up wi
 
 With `schilinskialexander/moonshine-shop` there is also a checkbox in the checkout.
 
+![moonshine-newsletter: Screenshot 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-newsletter/main/docs/images/newsletter.png)
+
+![moonshine-newsletter: Screenshot 2](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-newsletter/main/docs/images/newsletter-campaign.png)
+
 ## Features
 
 - **Sign-up** at `/newsletter` (or `@include('moonshine-newsletter::form')`), with an optional first name (at the top) and consent text.

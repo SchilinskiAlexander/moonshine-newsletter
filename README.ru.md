@@ -6,6 +6,10 @@
 
 С `schilinskialexander/moonshine-shop` дополнительно появляется флажок при оформлении заказа.
 
+![moonshine-newsletter: Снимок экрана 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-newsletter/main/docs/images/newsletter.png)
+
+![moonshine-newsletter: Снимок экрана 2](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-newsletter/main/docs/images/newsletter-campaign.png)
+
 ## Возможности
 
 - **Подписка** на странице `/newsletter` (или `@include('moonshine-newsletter::form')`), с необязательным именем (вверху) и текстом согласия.
